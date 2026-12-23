@@ -1,0 +1,8 @@
+# openai is optional.
+# Demo Mode uses only the Python standard library, so you can run
+#   python3 hello_healthcare_ai.py
+# without installing anything.
+#
+# Install this file only when you want Live Mode with OPENAI_API_KEY set:
+#   pip install -r requirements.txt
+openai
